@@ -1,0 +1,21 @@
+# Ambientes virtuais
+.venv/
+env/
+venv/
+
+# Cache / artefatos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Jupyter / VSCode
+.ipynb_checkpoints/
+.vscode/
+*.code-workspace
+
+# Logs / temporários
+*.log
+*.tmp
+.DS_Store
