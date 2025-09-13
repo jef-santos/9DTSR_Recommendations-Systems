@@ -21,8 +21,7 @@ Os critérios são ponderados e combinados em um **score final**, gerando um ran
 .
 ├── data/
 │   └── clientes_max4.txt   # Dataset sintético (~170 clientes × 8 serviços)
-├── notebooks/
-│   └── recsys_quantumfinance.ipynb   # Notebook principal com a POC
+├── notebook_prototipo.ipynb   # Notebook principal com a POC
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -49,7 +48,7 @@ pip install -r requirements.txt
 Abra o notebook:
 
 ```bash
-jupyter notebook notebooks/recsys_quantumfinance.ipynb
+jupyter notebook notebook_prototipo.ipynb
 ```
 
 Etapas principais:
